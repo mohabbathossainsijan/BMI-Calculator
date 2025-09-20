@@ -1,0 +1,93 @@
+body{
+  background: #ffe5ec;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+ } 
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+#main h1{
+  color:#fff;
+  font-size: 25px;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+#main{
+  background-image: linear-gradient(#ff0248, #ff6d31);
+  width: 90%;
+  padding:15px 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px solid #ddd;
+}
+
+#main label{
+  color: #fff;
+  font-size: 20px;
+}
+#main input{
+  display:flex;
+  width:90%;
+  color:#fff;
+  background-image: linear-gradient(#ff4a69, #ff7060);
+  padding: 5px 25px;
+  margin: 10px 0px;
+  border-radius: 5px; 
+}
+
+#main input:focus{
+  outline: none;
+}
+
+::placeholder{
+  color: #fff;
+  opacity: 1;
+}
+
+#main button{
+  background: #ffffff;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  border: 2px;
+  border-radius: 5px;
+}
+#main button:hover{
+  background: #6fe1f5;
+  
+}
+#main .result {
+background-color: #fff;
+padding: 5px 20px;
+font-size: 15px;
+border-radius: 10px;
+
+}
+.result{
+      display: none;
+    }
+
+#score{
+  background-color:#ddd;
+  color: #000000;
+  display: inline-block;
+  font-size: 50px;
+  padding: 10px 15px;
+  font-weight: 900;
+  border-radius: 5px;
+}
+#main .info{
+  background-color: #fff;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+ }
